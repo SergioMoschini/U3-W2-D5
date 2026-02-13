@@ -1,0 +1,53 @@
+body {
+  background: linear-gradient(to bottom, #ff5f6d, #ffc371);
+  min-height: 100vh;
+  margin: 0;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  color: #e76f51 !important;
+}
+.btn {
+  background-color: #9c6644 !important;
+  color: white;
+  border: none !important;
+  padding: 10px 20px !important;
+  cursor: pointer;
+}
+.form-wrapper {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: #d96c06 !important;
+  border-radius: 15px;
+}
+.form-wrapper:hover {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: #e76f51 !important;
+  border-radius: 15px;
+}
+
+.custom-input {
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: 1px solid #faedcd;
+  font-size: 1rem;
+  background-color: #9c6644 !important;
+}
+.custom-input:hover {
+  background-color: #f4a261 !important;
+}
+.btn:hover {
+  background-color: #f4a261 !important;
+}
+
+.bg-nav-color {
+  background-color: #c94c4c !important;
+}
+
+.mordor-container {
+  width: 300px;
+}
